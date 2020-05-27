@@ -9,3 +9,4 @@ About project
     * [ProteGO Safe and it’s documentation is licensed under](https://github.com/ProteGO-Safe/specs/wiki/ProteGO-Safe-and-it%E2%80%99s-documentation-is-licensed-under)
 
 Project documentation
+- [Project Repository](https://github.com/ProteGO-Safe/specs)
