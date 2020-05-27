@@ -1,6 +1,5 @@
 Project documentation
 - Introduction
-    * documentation
     * SARS-CoV-2 infection risk groups
     * Anonymity and security
     * Further principles
