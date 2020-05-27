@@ -7,3 +7,7 @@
 The project is being developed at the request of Ministry of Digital Affairs, by a consortium of companies: Tytani24 Sp. z o.o. (leaders), The Coders Sp. z o.o. , Webini Sp. z o.o. , Sigma Connectivity Sp. z o.o. , 25wat Sp. z o.o. , Klimas Legal, Mobile Flag, HOLDAPP supported by all willing contributors.
 
 Description of the Application versions can be found below:
+
+    * [Version 2.0 functionalities scope](https://github.com/ProteGO-Safe/specs/wiki/%5Bdone%5D-Version-2.0-functionalities-scope)
+    * [Version 3.0 functionalities scope](https://github.com/ProteGO-Safe/specs/wiki/%5Bdone%5D-Version-3.0-functionalities-scope)
+    * [Version 4.0 functionalities scope](https://github.com/ProteGO-Safe/specs/wiki/%5Bin-progress%5D-Version-4.0-functionalities-scope)
