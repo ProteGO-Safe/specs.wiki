@@ -1,5 +1,5 @@
 Project documentation
-- [https://github.com/ProteGO-Safe/specs/wiki/Introduction](Introduction)
+- [Introduction](https://github.com/ProteGO-Safe/specs/wiki/Introduction)
     * SARS-CoV-2 infection risk groups
     * Anonymity and security
     * Further principles
