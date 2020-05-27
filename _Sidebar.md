@@ -6,7 +6,6 @@ About project
     * [Version 2.0 functionalities scope](https://github.com/ProteGO-Safe/specs/wiki/%5Bdone%5D-Version-2.0-functionalities-scope)
     * [Version 3.0 functionalities scope](https://github.com/ProteGO-Safe/specs/wiki/%5Bdone%5D-Version-3.0-functionalities-scope)
     * [Version 4.0 functionalities scope](https://github.com/ProteGO-Safe/specs/wiki/%5Bin-progress%5D-Version-4.0-functionalities-scope)
-    * FAQ
     * ProteGO Safe and it’s documentation is licensed under
 
 Project documentation
