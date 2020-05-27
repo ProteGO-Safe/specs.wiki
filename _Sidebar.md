@@ -8,3 +8,5 @@ About project
     * Version 4.0 functionalities scop
     * FAQ
     * ProteGO Safe and it’s documentation is licensed under
+
+Project documentation
