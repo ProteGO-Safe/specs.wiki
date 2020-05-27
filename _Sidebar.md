@@ -3,7 +3,7 @@ About project
     * [SARS-CoV-2 infection risk groups](https://github.com/ProteGO-Safe/specs/wiki/SARS-CoV-2-infection-risk-groups)
     * [Anonymity and security](https://github.com/ProteGO-Safe/specs/wiki/Anonymity-and-security)
     * [Further principles](https://github.com/ProteGO-Safe/specs/wiki/Further-principles)
-    * Version 2.0 functionalities scope
+    * [Version 2.0 functionalities scope](https://github.com/ProteGO-Safe/specs/wiki/%5Bdone%5D-Version-2.0-functionalities-scope)
     * Version 3.0 functionalities scope
     * Version 4.0 functionalities scop
     * FAQ
