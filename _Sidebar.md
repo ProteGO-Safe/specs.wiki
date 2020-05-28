@@ -1,4 +1,4 @@
-About project
+About
 - [Introduction](https://github.com/ProteGO-Safe/specs/wiki/Introduction)
     * [SARS-CoV-2 infection risk groups](https://github.com/ProteGO-Safe/specs/wiki/SARS-CoV-2-infection-risk-groups)
     * [Anonymity and security](https://github.com/ProteGO-Safe/specs/wiki/Anonymity-and-security)
@@ -8,5 +8,5 @@ About project
     * [Version 4.0 functionalities scope](https://github.com/ProteGO-Safe/specs/wiki/%5Bin-progress%5D-Version-4.0-functionalities-scope)
     * [ProteGO Safe and it’s documentation is licensed under](https://github.com/ProteGO-Safe/specs/wiki/ProteGO-Safe-and-it%E2%80%99s-documentation-is-licensed-under)
 
-Project documentation
+Documentation
 - [Project Repository](https://github.com/ProteGO-Safe/specs)
