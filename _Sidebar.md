@@ -1,4 +1,4 @@
-About
+About ProteGo
 - [Introduction](https://github.com/ProteGO-Safe/specs/wiki/Introduction)
     * [SARS-CoV-2 infection risk groups](https://github.com/ProteGO-Safe/specs/wiki/SARS-CoV-2-infection-risk-groups)
     * [Anonymity and security](https://github.com/ProteGO-Safe/specs/wiki/Anonymity-and-security)
