@@ -1,6 +1,6 @@
 ## Pull Requests
 Use apropriate template and don't forget about [DISCLAIMER](#DISCLAIMER)
-- [Pull Request Template](Pull%20request%20template.md)
+- [Pull Request Template](Pull%20request%20template)
 - [Personal License Disclaimer Form](https://github.com/ProteGO-Safe/specs/blob/master/DISCLAIMER.pdf)
 
 ## DISCLAIMER
