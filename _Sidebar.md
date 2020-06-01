@@ -8,9 +8,6 @@ About
     * [Version 4.0 functionalities scope](https://github.com/ProteGO-Safe/specs/wiki/%5Bin-progress%5D-Version-4.0-functionalities-scope)
     * [ProteGO Safe and it’s documentation is licensed under](https://github.com/ProteGO-Safe/specs/wiki/ProteGO-Safe-and-it%E2%80%99s-documentation-is-licensed-under)
 
-Documentation
-- [Project Repository](https://github.com/ProteGO-Safe/specs)
-
 Contributing
 - [How to contribute](https://github.com/ProteGO-Safe/specs/blob/master/.github/PULL_REQUEST_TEMPLATE/README.md)
 - [Code of conduct](https://github.com/ProteGO-Safe/specs/blob/master/.github/CODE_OF_CONDUCT_en.md)
