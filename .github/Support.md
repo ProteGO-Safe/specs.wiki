@@ -1,9 +1,9 @@
 ## Issues - Features, Bugs and Security:
 
 Please create new Issues in apropriate repository only using the correct issue template type:
-- [Features](Feature%20request%20template.md)
-- [Bugs](Issue%20template.md)
-- [Security](Security.md)
+- [Features](Feature%20request%20template)
+- [Bugs](Issue%20template)
+- [Security](Security)
 
 New GitHub issues may be automatically closed/deleted if not related or not compatible with the templates provided.  
 
