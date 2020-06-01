@@ -1,15 +1,15 @@
 ## Issues - Features, Bugs and Security:
 
 Please create new Issues in apropriate repository only using the correct issue template type:
-- [Features](ISSUE_TEMPLATE/feature_request.md)
-- [Bugs](ISSUE_TEMPLATE/bug_report.md)
-- [Security](SECURITY.md)
+- [Features](Feature%20request%20template.md)
+- [Bugs](Issue%20template.md)
+- [Security](Security.md)
 
 New GitHub issues may be automatically closed/deleted if not related or not compatible with the templates provided.  
 
 ## New Issue templates:
 
-If you would like to provide a new Issue template please create a [Pull Request](PULL_REQUEST_TEMPLATE/README.md) relating to at least one Issue.  
+If you would like to provide a new Issue template please create a [Pull Request](How%20to%20contribute.md) relating to at least one Issue.  
 
 ## Community support
 **Please do not use GitHub Issues for generic support questions or unreleated discussions. Instead please use Stack Overflow:**  
