@@ -1,5 +1,3 @@
-# Dictionary
-
 ### End User
 
 A natural person bearing full legal capacity, who have installed the app, accepted its Terms and Conditions and its Privacy Policy and who is actively using ProteGO Safe
