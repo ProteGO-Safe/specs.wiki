@@ -7,6 +7,7 @@ About ProteGo
 - [Version 3.0 functionalities scope](https://github.com/ProteGO-Safe/specs/wiki/%5Bdone%5D-Version-3.0-functionalities-scope)
 - [Version 4.0 functionalities scope](https://github.com/ProteGO-Safe/specs/wiki/%5Bin-progress%5D-Version-4.0-functionalities-scope)
 - [ProteGO Safe and it’s documentation is licensed under](https://github.com/ProteGO-Safe/specs/wiki/ProteGO-Safe-and-it%E2%80%99s-documentation-is-licensed-under)
+- [Dictonary](https://github.com/ProteGO-Safe/specs/wiki/Dictonary)
 
 Contributing
 - [How to contribute](https://github.com/ProteGO-Safe/specs/wiki/How-to-contribute)
